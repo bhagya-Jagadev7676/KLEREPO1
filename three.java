@@ -1,0 +1,2 @@
+pubic void main{
+}
